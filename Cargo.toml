@@ -1,0 +1,13 @@
+[package]
+name = "tape-area"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+authors = ["Abdur Rehman"]
+description = "Parse tape-measure lengths such as 12' 6 1/2\" and work out square footage."
+homepage = "https://calculatessqft.com/"
+documentation = "https://docs.rs/tape-area"
+readme = "README.md"
+license = "MIT"
+keywords = ["feet", "inches", "measurement", "area", "parser"]
+categories = ["parser-implementations", "mathematics", "command-line-utilities"]

@@ -1,0 +1,37 @@
+name: tape-area
+title: Tape Area
+version: "0.1.0"
+summary: Work out square footage from tape-measure lengths
+description: |
+  Type a room the way you read it off the tape, such as 14' 6" x 11' 3",
+  and get square feet, square yards and square metres.
+
+  - Reads feet, inches, fractions, yards and metric
+  - Treats 12' 6" as 12.5 feet, not 12.6
+  - Adds up several rectangles, so L-shaped rooms work too
+  - Runs offline
+
+  Example:
+
+      tape-area "14' 6\" x 11' 3\"" "8' 9\" x 6' 4\""
+
+  A web version of the calculator is at the website link on this page.
+website: https://calculatessqft.com/
+source-code: https://github.com/Mustafa77-7/tape-area
+license: MIT
+base: core24
+grade: stable
+confinement: strict
+
+platforms:
+  amd64:
+  arm64:
+
+apps:
+  tape-area:
+    command: bin/tape-area
+
+parts:
+  tape-area:
+    plugin: rust
+    source: .
