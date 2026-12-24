@@ -1,0 +1,27 @@
+name: Docker image
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: docker build -t test .
+      - name: Smoke test
+        run: |
+          docker run --rm test "14' 6\" x 11' 3\"" | tee out.txt
+          grep -q "163.13 sq ft" out.txt
+      - name: Push
+        env:
+          DOCKER_USER: ${{ secrets.DOCKERHUB_USERNAME }}
+          DOCKER_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          echo "$DOCKER_TOKEN" | docker login -u "$DOCKER_USER" --password-stdin
+          for tag in 0.1.0 latest; do
+            docker tag test "$DOCKER_USER/tape-area:$tag"
+            docker push "$DOCKER_USER/tape-area:$tag"
+          done
+          docker logout
