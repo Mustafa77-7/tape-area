@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.mustafa77-7</groupId>
+  <artifactId>tape-area</artifactId>
+  <version>0.1.0</version>
+  <packaging>jar</packaging>
+  <name>tape-area</name>
+  <description>Parses tape-measure lengths such as 12 ft 6 1/2 in and works out square footage</description>
+  <url>https://calculatessqft.com/</url>
+  <licenses>
+    <license>
+      <name>MIT</name>
+      <url>https://opensource.org/license/mit</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>Abdur Rehman</name>
+      <url>https://github.com/Mustafa77-7</url>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:https://github.com/Mustafa77-7/tape-area.git</connection>
+    <url>https://github.com/Mustafa77-7/tape-area</url>
+  </scm>
+</project>
